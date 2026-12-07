@@ -1,0 +1,1026 @@
+{
+  "Metadata": {
+    "brandName": "Mawtin: Property Development",
+    "defaultDescription": "Discover Better Places. Find Your Future.",
+    "home": {
+      "title": "Mawtin: Discover Real Estate Projects | Find Your Future.",
+      "description": "Explore a curated collection of real estate projects with Mawtin. Discover thoughtfully presented properties, explore project details, and find the right place for your next investment or home."
+    },
+    "projects": {
+      "title": "Our Projects - Explore Real Estate Developments | Mawtin",
+      "description": "Explore Mawtin's collection of real estate projects. Browse project details, discover property features, and find opportunities that match your vision and lifestyle."
+    },
+    "articles": {
+      "title": "Articles - Latest News and Inspiration | Nexa Cart",
+      "description": "Stay up-to-date with the latest fashion trends, product reviews, and exclusive offers. Explore the world of fashion and lifestyle with Nexa Cart."
+    },
+    "about": {
+      "title": "About Us - Discover the Vision Behind Mawtin",
+      "description": "Get to know Mawtin and our vision for making real estate exploration simpler. We bring property projects together in one place, helping you discover spaces and opportunities with confidence."
+    },
+    "contact": {
+      "title": "Contact Us - Get in Touch with Mawtin",
+      "description": "Have questions about a project or need more information? Get in touch with Mawtin. We're here to help you explore your options and find the information you need."
+    },
+    "profile": {
+      "main": "My Profile",
+      "orders": "My Orders",
+      "reviews": "My Reviews",
+      "settings": "Account Settings"
+    }
+  },
+  "admin": {
+    "titles": {
+      "addProduct": "Add Product",
+      "updateProduct": "Update Product",
+      "addCategory": "Add Category",
+      "updateCategory": "Update Category",
+      "addArticle": "Add Article",
+      "updateArticle": "Update Article"
+    },
+    "actions": {
+      "addCategory": "Add Category",
+      "addProduct": "Add Product",
+      "addArticle": "Add Article",
+      "updateArticle": "Update Article"
+    },
+    "messages": {
+      "noCategories": "No categories found.",
+      "categoryNotFound": "Category not found.",
+      "noProducts": "No products found.",
+      "productNotFound": "Product not found.",
+      "productDeleted": "Product deleted successfully.",
+      "productsDeleted": "Products deleted successfully.",
+      "categoryDeleted": "Category deleted successfully.",
+      "categoriesDeleted": "Categories deleted successfully.",
+      "articleAdded": "Article added successfully.",
+      "articleUpdated": "Article updated successfully.",
+      "articleNotFound": "Article not found.",
+      "articleDeleted": "Article deleted successfully.",
+      "articlesDeleted": "Articles deleted successfully.",
+      "messageNotFound": "Message not found.",
+      "messageDeleted": "Message deleted successfully.",
+      "messagesDeleted": "Messages deleted successfully.",
+      "reviewNotFound": "Review not found.",
+      "reviewDeleted": "Review deleted successfully.",
+      "reviewsDeleted": "Reviews deleted successfully.",
+      "noIdsProvided": "No ids provided."
+    },
+    "navTabs": {
+      "products": "Products",
+      "orders": "Orders",
+      "reviews": "Reviews",
+      "categories": "Categories",
+      "articles": "Articles",
+      "articleCategories": "Article Categories",
+      "users": "Users",
+      "messages": "Messages",
+      "settings": "Settings"
+    },
+    "contact": {
+      "title": "Contact messages",
+      "description": "Inquiries submitted from the contact form on the site.",
+      "empty": "No messages yet.",
+      "search": "Search",
+      "searchPlaceholder": "Search by name, email, or message…",
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "preview": "Preview",
+        "date": "Date",
+        "actions": "Actions"
+      },
+      "view": "View",
+      "delete": "Delete",
+      "dialogTitle": "Message details",
+      "dialogDescription": "Full contact inquiry including name, email, date, and message text.",
+      "fullMessage": "Message",
+      "close": "Close",
+      "replyViaEmail": "Reply via email",
+      "replySubjectPrefix": "Re"
+    },
+    "reviews": {
+      "reviewDetails": "Review details",
+      "product": "Product",
+      "comment": "Customer Review",
+      "noComment": "No written comment provided by the customer.",
+      "read": "Read",
+      "unread": "Unread",
+      "close": "Close"
+    },
+    "userProfile": {
+      "ban": "Ban User",
+      "changeRole": "Change Role",
+      "orders": "Orders",
+      "reviews": "Reviews",
+      "joined": "Joined",
+      "status": "Status",
+      "personalInfo": "Personal Information",
+      "email": "Email",
+      "phone": "Phone",
+      "role": "Role",
+      "noData": "Not available",
+      "lastLogin": "Last login",
+      "firstLogin": "First login",
+      "neverLoggedIn": "Never logged in",
+      "noReviews": "No reviews found"
+    }
+  },
+  "footer": {
+    "description": "Mawtin is committed to delivering a high level of expertise, customer service, and attention to detail to the marketing and sales of luxury real estate, and rental properties.",
+    "sections": {
+      "contact": "Contact Us",
+      "links": "Quick Links"
+    },
+    "links": {
+      "contact": "Contact Us"
+    },
+    "copyright": {
+      "rights": "All Rights Reserved",
+      "designer": "Designed By"
+    }
+  },
+  "homePage": {
+    "hero": {
+      "overline": {
+        "first": "MODERN SPACES",
+        "second": "BETTER LIVING"
+      },
+      "title": "Building More Than",
+      "highlight": "Just Properties",
+      "description": "We create thoughtfully designed communities that inspire a better way of life.",
+      "btn-explore": "Explore Our Projects"
+    },
+    "statistics": {
+      "title": "Numbers That",
+      "highlight": "Build Trust",
+      "description": "Our track record speaks for itself. We’re proud to have created thriving communities and delivered exceptional value across every project.",
+      "card-1": {
+        "title": "Completed Project"
+      },
+      "card-2": {
+        "title": "Happy Families"
+      },
+      "card-3": {
+        "title": "Units delivered"
+      },
+      "card-4": {
+        "title": "Prime Locations"
+      }
+    },
+    "whyChooseUs": {
+      "title": "More Than a Place",
+      "highlight": "To Live",
+      "description": "We create more than properties, we craft exceptional spaces, prime locations, and lasting value designed around the way you want to live.",
+      "items": [
+        {
+          "title": "Thoughtfully Designed",
+          "description": "Modern architecture, elegant details, and spaces built for a better way of living."
+        },
+        {
+          "title": "Strategic Location",
+          "description": "Carefully selected locations that keep you close to what matters most."
+        },
+        {
+          "title": "Uncompromising Quality",
+          "description": "High-quality materials and thoughtful details that make every space exceptional."
+        },
+        {
+          "title": "Enduring Value",
+          "description": "Properties designed to offer lasting value and a rewarding investment for the future."
+        }
+      ]
+    },
+    "ads": {
+      "title": "Your Next Chapter",
+      "highlight": "Starts Here",
+      "description": "Discover exceptional properties in sought-after locations, thoughtfully selected to match your lifestyle and aspirations.",
+      "action": "Book a Tour"
+    },
+    "projects": {
+      "title": "Spaces Made For",
+      "highlight": "Better Living",
+      "description": "Explore thoughtfully selected properties designed to match your lifestyle, your ambitions, and the way you want to live."
+    }
+  },
+  "projectsPage": {
+    "title": "Discover our",
+    "highlight": "real estate projects",
+    "description": "A curated selection of premium real estate projects, designed to meet your aspirations and provide you with genuine value.",
+    "filters": {
+      "all": "All",
+      "search": "Search for projects..."
+    },
+    "noProducts": "No projects found in this page.",
+    "goToShop": "Back to first page"
+  },
+  "productPage": {
+    "description": "Description",
+    "reviews": "Reviews",
+    "viewReviews": "View All Reviews",
+    "yourRating": "Your Rating",
+    "writeReview": "Write a Review",
+    "editReview": "Edit Your Review",
+    "reviewContent": "Review Content",
+    "deleteReviewTitle": "Delete Review",
+    "noDescription": "No Description Found For This Product Yet.",
+    "noReviews": "No Reviews Found For This Product Yet.",
+    "related": "Related Products"
+  },
+  "aboutPage": {
+    "title": "Building More Than",
+    "highlight": "Homes",
+    "story": {
+      "label": "Our Story",
+      "title": "From vision to",
+      "highlight": "Real Impact",
+      "description": "We stay accessible, responsive, and committed throughout every stage of the real estate process. From first contact to final details, our goal is to provide clear guidance, honest communication, and a smooth experience you can feel confident in. We believe great real estate service starts with being available, attentive, and transparent."
+    },
+    "cards": {
+      "vision": {
+        "label": "Our Vision",
+        "title": "We Are",
+        "highlight": "Reliable",
+        "description": "We aim to build lasting relationships through trust, transparency, and a commitment to making every real estate experience simple and rewarding."
+      },
+      "goal": {
+        "label": "Our Goal",
+        "title": "Building Better",
+        "highlight": "Futures",
+        "description": "Our goal is to create better opportunities through carefully selected properties, thoughtful service, and lasting value for every client."
+      }
+    }
+  },
+  "contactPage": {
+    "title": "Let’s Shape Your",
+    "highlight": "Future Space",
+    "location": "Location",
+    "address": "Hatteras Lane, Hollywood, FL 33019, USA",
+    "description": "Ask about orders, products, or partnerships. Fill out the form and our team will respond as soon as possible.",
+    "action": "Open in Google Maps"
+  },
+  "profile": {
+    "breadcrumb": {
+      "profile": "Dashboard",
+      "settings": "Settings"
+    },
+    "menu": {
+      "settings": "Settings",
+      "logout": "Logout"
+    },
+    "settingsPage": {
+      "title": "Account Settings",
+      "description": "Manage your account preferences and security settings.",
+      "infoCard": {
+        "title": "Update Account Information",
+        "description": "Manage your personal details and profile information."
+      },
+      "passwordCard": {
+        "title": "Change Password",
+        "description": "Enter your current password to set a new one."
+      }
+    }
+  },
+  "maintenancePage": {
+    "title": "We are currently undergoing maintenance.",
+    "description": "We are updating the website to provide you with a better experience. We will be back very soon!."
+  },
+  "notFoundPage": {
+    "title": "Oops! page not found",
+    "description": "The page you are looking for does not exist",
+    "back": "Back to Home"
+  },
+  "forms": {
+    "labels": {
+      "name": "Full Name",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "title": "Title",
+      "slug": "Slug",
+      "email": "Email",
+      "address": "Address",
+      "country": "Country",
+      "state": "State",
+      "city": "City",
+      "zipCode": "Zip Code",
+      "price": "Price",
+      "maxPrice": "Max Price",
+      "discount": "Discount",
+      "maxQuantity": "Max Quantity",
+      "description": "Description",
+      "longDescription": "Long Description",
+      "excerpt": "Excerpt",
+      "content": "Content",
+      "stock": "Stock",
+      "categories": "Categories",
+      "category": "Category",
+      "isFeatured": "Is Featured",
+      "isPublished": "Is Published",
+      "couponCode": "Coupon Code",
+      "couponDiscount": "Coupon Discount",
+      "size": "Size",
+      "sizeLabel": "Size",
+      "order": "Order",
+      "phone": "Phone Number",
+      "remember": "Remember me",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmNewPassword": "Confirm New Password",
+      "rating": "Select at least one star",
+      "comment": "Your Comment",
+      "message": "Subject",
+      "image": "Upload Image",
+      "gallery": "Image Gallery",
+      "listingType": "Listing Type",
+      "sale": "For Sale",
+      "rent": "For Rent",
+      "area": "Area",
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "parking": "Parking Spaces",
+      "location": "Location",
+      "mapUrl": "Google Maps URL",
+      "features": "Property Features"
+    },
+    "placeholders": {
+      "preferEnglish": "Preferably in english",
+      "searchProducts": "Discover premium products you'll love, all in one place.",
+      "search": "Search...",
+      "comment": "Share your experience with this product...",
+      "contactMessage": "How can we help you?",
+      "gallery": "Click here to upload gallery images",
+      "selectCategory": "Select Category",
+      "addFeature": "Add a feature (e.g., Swimming Pool, Gym, etc.)",
+      "contact": {
+        "name": "Enter your full name",
+        "propertyType": "Property Type  Interested In",
+        "email": "Enter your email address",
+        "phone": "Enter your phone number",
+        "message": "Write your message here..."
+      }
+    },
+    "validations": {
+      "name": {
+        "required": "Name is required."
+      },
+      "firstName": {
+        "required": "First name is required."
+      },
+      "lastName": {
+        "required": "Last name is required."
+      },
+      "title": {
+        "required": "Title is required."
+      },
+      "email": {
+        "required": "Email is required.",
+        "invalid": "Invalid email address.",
+        "exists": "Email already exists."
+      },
+      "phone": {
+        "required": "Phone is required.",
+        "invalid": "Invalid phone number.",
+        "countryCode": "Invalid Or Missing country code."
+      },
+      "password": {
+        "required": "Password is required.",
+        "minLength": "Password must be at least 8 characters.",
+        "maxLength": "Password must be at most 20 characters.",
+        "confirmRequired": "Confirm password is required.",
+        "currentPasswordRequired": "Current password is required.",
+        "newPasswordRequired": "New password is required.",
+        "confirmNewPasswordRequired": "Confirm new password is required.",
+        "match": "Passwords do not match."
+      },
+      "code": {
+        "required": "Verification code is required.",
+        "invalid": "Invalid verification code."
+      },
+      "invalidEmailOrPassword": "Invalid email or password.",
+      "image": {
+        "maxSize": "Image size must be less than 5MB.",
+        "invalidType": "Invalid image type.",
+        "required": "Image is required."
+      },
+      "slug": {
+        "required": "Slug is required."
+      },
+
+      "price": {
+        "required": "Price is required."
+      },
+      "maxPrice": {
+        "required": "Max price is required."
+      },
+      "stock": {
+        "required": "Stock is required."
+      },
+      "description": {
+        "required": "Description is required."
+      },
+      "content": {
+        "required": "Content is required."
+      },
+      "category": {
+        "required": "Choose at least one category."
+      },
+      "size": {
+        "required": "Size is required.",
+        "sizeLabelRequired": "Size name is required."
+      },
+      "address": {
+        "required": "Address is required."
+      },
+      "country": {
+        "required": "Country is required."
+      },
+      "state": {
+        "required": "State is required."
+      },
+      "city": {
+        "required": "City is required."
+      },
+      "zipCode": {
+        "required": "Zip code is required."
+      },
+      "rating": {
+        "required": "Select at least one star for rating."
+      },
+      "message": {
+        "required": "Message is required.",
+        "min": "Please write at least 10 characters.",
+        "max": "Message is too long."
+      },
+      "comment": {
+        "min": "Please write at least 2 characters.",
+        "max": "Comment is too long. Please write at most 1000 characters."
+      }
+    },
+    "actions": {
+      "save": "Save Changes",
+      "apply": "Apply",
+      "submit": "Submit",
+      "send": "Send Message",
+      "cancel": "Cancel",
+      "back": "Back",
+      "loading": "Please wait...",
+      "forgotPassword": "Forgot password?",
+      "login": "Login",
+      "register": "Create account",
+      "resetPassword": "Reset Password",
+      "backToLogin": "Back to login",
+      "goToLogin": "Go to login",
+      "addReview": "Add Review",
+      "updateReview": "Update Review",
+      "deleteReview": "Delete Review",
+      "dontHaveAccount": "Don't have an account?",
+      "alreadyHaveAccount": "Already have an account?"
+    },
+    "messages": {
+      "loading": "Please wait...",
+      "error": "Something went wrong. Please try again.",
+      "verifyEmailSend": "Email Sent. verify your email.",
+      "resetPasswordSend": "Reset password link sent. Please check your email",
+      "tokenNotFound": "Invalid or missing token.",
+      "tokenExpired": "token expired.",
+      "userNotFound": "user not found.",
+      "successLogin": "Welcome back!",
+      "successRegister": "Account created successfully.",
+      "successVerify": "Your email has been verified successfully.",
+      "successResetPassword": "Password reset successfully. Please login.",
+      "successChangePassword": "Password changed successfully.",
+      "successUpdateProfile": "Profile updated successfully.",
+      "invalidCurrentPassword": "Invalid current password.",
+      "passwordNotSet": "Password not set.",
+      "articleAdded": "Article added successfully.",
+      "articleUpdated": "Article updated successfully.",
+      "categoryAdded": "Category added successfully.",
+      "categoryUpdated": "Category updated successfully.",
+      "productAdded": "Product added successfully.",
+      "productUpdated": "Product updated successfully.",
+      "contactSent": "Your message has been received. We will get back to you soon.",
+      "unauthorized": "Something went wrong. Please log in again.",
+      "forbidden": "You are not allowed to perform this action.",
+      "alreadyVerified": "Email already verified.",
+      "slugExists": "Slug already exists. Please choose a different one."
+    },
+    "demo": {
+      "loginButton": "Explore Admin Demo",
+      "loginHint": "Read-only preview for recruiters & evaluators",
+      "banner": "Demo Preview Mode: You can explore the dashboard freely, while saving, deleting, and sensitive data are restricted.",
+      "readOnlyMessage": "Demo Mode (Read-Only): Saving, editing, and deleting are restricted to administrators."
+    }
+  },
+  "auth": {
+    "loginPage": {
+      "title": "Login",
+      "description": "Access your account and continue your shopping journey.",
+      "forgot": "Forgot password?",
+      "submit": "Login",
+      "confirmCode": "Confirm the code",
+      "google": "Login with Google"
+    },
+    "registerPage": {
+      "title": "Register",
+      "description": "Create your account and start your journey with us.",
+      "submit": "Create account"
+    },
+    "VerifyPage": {
+      "success": {
+        "title": "Email Verified",
+        "message": "Your email has been verified"
+      },
+      "error": {
+        "title": "Error",
+        "message": "Something went wrong. Please try again"
+      },
+      "action": "Go to login"
+    },
+    "forgotPasswordPage": {
+      "title": "Reset Password",
+      "description": "Enter your email to reset your password.",
+      "submit": "Send",
+      "back": "Back to login"
+    },
+    "resetPasswordPage": {
+      "title": "Reset Password",
+      "description": "Enter your new password.",
+      "submit": "Reset Password",
+      "back": "Back to login"
+    }
+  },
+  "navbar": {
+    "location": "Location: New Cairo, Cairo, Egypt",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "login": "Sign In",
+    "register": "Sign Up",
+    "logout": "Logout",
+    "welcome": "Welcome to Mawtin",
+    "signIn": "Sign in to manage your account."
+  },
+  "shared": {
+    "actions": {
+      "more": "View All",
+      "readMore": "Read More",
+      "less": "Show Less",
+      "save": "Save",
+      "next": "Next",
+      "previous": "Previous",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "all": "All",
+      "loading": "Please wait...",
+      "checkout": "Proceed to Checkout",
+      "placeOrder": "Place My Order",
+      "search": "Search",
+      "bookTour": "Book A Tour"
+    },
+    "messages": {
+      "loading": "Please wait...",
+      "error": "Something went wrong. Please try again.",
+      "reachedMax": "You have reached the maximum quality.",
+      "reachedStock": "Out of stock.",
+      "addedToCart": "Product added to cart successfully.",
+      "plusToCart": "Quantity increased successfully.",
+      "minusFromCart": "Quantity decreased successfully.",
+      "removedFromCart": "Product removed from cart successfully.",
+      "emptyCart": "Your cart is empty.",
+      "addedToWishlist": "Added to wishlist.",
+      "removedFromWishlist": "Removed from wishlist.",
+      "noResults": "No results found for",
+      "reviewAdded": "Review Added successfully",
+      "reviewUpdated": "Review Updated successfully",
+      "reviewDeleted": "Review Deleted successfully",
+      "haveToLogin": "You must log in to perform this action.",
+      "unauthorized": "Something went wrong. Please log in again.",
+      "userDeleted": "User is deleted.",
+      "userBanned": "User is banned.",
+      "forbidden": "You are not allowed to perform this action.",
+      "productNotFound": "Product not found.",
+      "orderNoutFound": "Order not found.",
+      "cannotCancelOrder": "Cannot cancel an order that has been shipped or paid.",
+      "orderCancelled": "Order cancelled successfully.",
+      "userNotFound": "User not found.",
+      "cannotUpdateYourRole": "You cannot update your role.",
+      "cannotUpdateYourStatus": "You cannot update your status.",
+      "statusUpdated": "Status updated successfully.",
+      "roleUpdated": "Role updated successfully.",
+      "orderNotFound": "Order not found.",
+      "generalSettingsUpdated": "General settings updated successfully.",
+      "shippingSettingsUpdated": "Shipping settings updated successfully.",
+      "homePageSettingsUpdated": "Home page settings updated successfully."
+    },
+    "pages": {
+      "about": "About Us",
+      "dashboard": "Dashboard",
+      "home": "Home",
+      "projects": "Projects",
+      "blogs": "Blogs",
+      "cart": "Cart",
+      "checkout": "Checkout",
+      "wishlist": "Wishlist",
+      "contact": "Contact",
+      "profile": {
+        "main": "Profile",
+        "orders": "Orders",
+        "wishlist": "Wishlist",
+        "address": "Address",
+        "settings": "Settings",
+        "logout": "Logout"
+      },
+      "login": "Login",
+      "register": "Register"
+    },
+    "testimonials": {
+      "title": "Real Stories",
+      "helights": "Lasting Impressions",
+      "description": "Hear from the people who made Mawtin part of their journey. Their experiences reflect our commitment to quality, trust, and a better way of living..",
+      "cards": [
+        {
+          "name": "Ahmed Ali",
+          "role": "Homeowner",
+          "say": "Finding our dream home was easier than we expected. The entire experience was smooth, organized, and gave us confidence at every step."
+        },
+        {
+          "name": "Mohamed Hassan",
+          "role": "Property Investor",
+          "say": "Mawtin made exploring different properties much simpler. The platform helped us discover suitable opportunities and make better-informed decisions."
+        },
+        {
+          "name": "Omar Ibrahim",
+          "role": "First-time Buyer",
+          "say": "I really appreciated how easy it was to explore properties and find the details I needed. It made the whole search feel less overwhelming."
+        },
+        {
+          "name": "Sara Mahmoud",
+          "role": "Happy Homeowner",
+          "say": "A great experience from start to finish. The attention to detail and the quality of the property listings made finding our new home enjoyable."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Let's Find Your",
+      "highlight": "Perfect Property",
+      "description": "Have a question or need assistance? Our team is here to help you every step of the way. Simply fill out the form.",
+      "info": "Contact Info"
+    },
+    "projectProps": {
+      "category": "Category",
+      "aboutProject": "About This Project",
+      "propertyDetails": "Property Details",
+      "features": "Features",
+      "location": "Location",
+      "bedrooms": "Beds",
+      "bathrooms": "Baths",
+      "area": "sq ft",
+      "parking": "Parking",
+      "locationDescription": "Discover the surrounding area and explore nearby places, amenities, and everything this location has to offer.",
+      "openGoogleMaps": "Open in Google Maps",
+      "mapUnavailable": "Map is currently unavailable"
+    },
+    "orderSummary": {
+      "summary": "Order Summary",
+      "products": "Products",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "shipping": "Shipping",
+      "tax": "Tax",
+      "free": "Free",
+      "paymentSummary": "Payment Summary",
+      "total": "Total"
+    },
+    "projectCard": {
+      "sqFt": "sq ft",
+      "beds": "Beds",
+      "baths": "Baths",
+      "month": "month",
+      "home": "Home",
+      "sale": "For Sale",
+      "rent": "For Rent",
+      "images": "Images"
+    }
+  },
+  "modals": {
+    "delete": {
+      "title": "Confirm Deletion",
+      "description": "Are you sure you want to delete this {item}? This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Delete",
+      "items": {
+        "review": "Review",
+        "reviews": "Reviews",
+        "category": "Category",
+        "categories": "Categories",
+        "article": "Article",
+        "articles": "Articles",
+        "message": "Message",
+        "messages": "Messages",
+        "product": "Product",
+        "products": "Products",
+        "order": "Order",
+        "orders": "Orders",
+        "user": "User",
+        "users": "Users"
+      }
+    }
+  },
+  "tables": {
+    "selectedRows": "Selected Rows",
+    "orders": {
+      "searchPlaceholder": "Search by ID or Product Name...",
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Orders By",
+        "newest": "Newest",
+        "oldest": "Oldest",
+        "priceHighToLow": "Price: High to Low",
+        "priceLowToHigh": "Price: Low to High"
+      },
+      "columns": {
+        "id": "Order ID",
+        "items": "Items",
+        "count": "{count} Items",
+        "date": "Date",
+        "status": "Status",
+        "price": "Total Price",
+        "paymentMethod": "Payment Method",
+        "paymentStatus": "Payment Status",
+        "actions": "Actions"
+      },
+      "cells": {
+        "items": "Items"
+      },
+      "statuses": {
+        "pending": "Pending",
+        "processing": "Processing",
+        "paid": "Paid",
+        "unpaid": "Unpaid",
+        "shipped": "Shipped",
+        "delivered": "Delivered",
+        "cancelled": "Cancelled",
+        "noActions": "No Actions",
+        "changeStatus": "Change Status"
+      },
+      "rowsSelection": "{selected} of {total} row(s) selected.",
+      "empty": "No orders found."
+    },
+    "categories": {
+      "searchPlaceholder": "Search by Name...",
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Categories By",
+        "newest": "Newest",
+        "oldest": "Oldest"
+      },
+      "columns": {
+        "title": "Title",
+        "image": "Image",
+        "actions": "Actions"
+      },
+      "rowsSelection": "{selected} of {total} row(s) selected.",
+      "empty": "No categories found."
+    },
+    "products": {
+      "searchPlaceholder": "Search by Name...",
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Products By",
+        "newest": "Newest",
+        "oldest": "Oldest",
+        "priceHighToLow": "Price: High to Low",
+        "priceLowToHigh": "Price: Low to High"
+      },
+      "columns": {
+        "image": "Image",
+        "title": "Title",
+        "size": "Size",
+        "price": "Price",
+        "actions": "Actions"
+      },
+      "rowsSelection": "{selected} of {total} row(s) selected.",
+      "empty": "No products found."
+    },
+    "articles": {
+      "searchPlaceholder": "Search by Title...",
+      "published": "Published",
+      "unpublished": "Unpublished",
+      "featured": "Featured",
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Articles By",
+        "newest": "Newest",
+        "oldest": "Oldest"
+      },
+      "columns": {
+        "title": "Title",
+        "image": "Image",
+        "category": "Category",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "rowsSelection": "{selected} of {total} row(s) selected.",
+      "empty": "No articles found."
+    },
+    "messages": {
+      "searchPlaceholder": "Search by Name, Email or Message...",
+      "empty": "No messages found",
+      "rowsSelection": "{selected} of {total} messages selected",
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "preview": "Message Preview",
+        "date": "Date",
+        "actions": "Actions"
+      },
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Messages By",
+        "newest": "Newest",
+        "oldest": "Oldest"
+      }
+    },
+    "reviews": {
+      "searchPlaceholder": "Search by Name, Email or Review...",
+      "empty": "No reviews found",
+      "rowsSelection": "{selected} of {total} reviews selected",
+      "columns": {
+        "userName": "User Name",
+        "email": "Email",
+        "productName": "Product Title",
+        "comment": "Comment",
+        "date": "Date",
+        "actions": "Actions"
+      },
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Reviews By",
+        "newest": "Newest",
+        "oldest": "Oldest",
+        "rating": "Rating"
+      }
+    },
+    "users": {
+      "searchPlaceholder": "Search by Name, Email or Role...",
+      "empty": "No users found",
+      "rowsSelection": "{selected} of {total} users selected",
+      "columns": {
+        "image": "Image",
+        "name": "Name",
+        "email": "Email",
+        "role": "Role",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "sort": {
+        "title": "Sort By",
+        "label": "Sort Users By",
+        "newest": "Newest",
+        "oldest": "Oldest",
+        "name": "Name",
+        "user": "User",
+        "admin": "Admin"
+      },
+      "statuses": {
+        "active": "Active",
+        "banned": "Banned"
+      }
+    }
+  },
+  "settings": {
+    "theme": {
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "navTabs": {
+      "general": "General",
+      "homePage": "Home Page",
+      "financial": "Financial"
+    },
+    "general": {
+      "title": "General Settings",
+      "sections": {
+        "branding": "Branding",
+        "info": "Information",
+        "contact": "Contact"
+      }
+    },
+    "financial": {
+      "title": "Financial Settings"
+    },
+    "homePage": {
+      "title": "Home Page Settings",
+      "sections": {
+        "hero": "Hero Section",
+        "features": "Features Section",
+        "ads": "Ads Section",
+        "testimonials": "Testimonials Section",
+        "contact": "Contact Section",
+        "controls": "Display Controls"
+      }
+    },
+    "forms": {
+      "labels": {
+        "siteName": "Site Name",
+        "siteDescription": "Site Description",
+        "siteLogo": "Site Logo",
+        "siteFavicon": "Site Favicon",
+        "contactEmail": "Contact Email",
+        "contactPhone": "Contact Phone",
+        "deliveryFee": "Delivery Fee",
+        "freeDeliveryLimit": "Free Delivery Limit",
+        "taxPercentage": "Tax Percentage",
+        "currencyCode": "Currency Code",
+        "isMaintenanceMode": "Is Maintenance Mode",
+        "showTrending": "Show Trending Section",
+        "showAds": "Show Ads Section",
+        "showTestimonials": "Show Testimonials Section",
+        "heroImage": "Hero Image",
+        "heroTitle": "Hero Title",
+        "heroSubtitle": "Hero Subtitle",
+        "heroDescription": "Hero Description",
+        "heroButton1Text": "Hero Button 1 Text",
+        "heroButton2Text": "Hero Button 2 Text",
+        "heroButton1Link": "Hero Button 1 Link",
+        "heroButton2Link": "Hero Button 2 Link",
+        "featuresTitle": "Features Title",
+        "featuresSubtitle": "Features Subtitle",
+        "featuresDescription": "Features Description",
+        "featuresCard1Icon": "Card 1 Icon",
+        "featuresCard1Title": "Features Card 1 Title",
+        "featuresCard1Description": "Features Card 1 Description",
+        "featuresCard2Icon": "Card 2 Icon",
+        "featuresCard2Title": "Features Card 2 Title",
+        "featuresCard2Description": "Features Card 2 Description",
+        "featuresCard3Icon": "Card 3 Icon",
+        "featuresCard3Title": "Features Card 3 Title",
+        "featuresCard3Description": "Features Card 3 Description",
+        "adsImage": "Ads Image",
+        "adsTitle": "Ads Title",
+        "adsDescription": "Ads Description",
+        "adsButtonText": "Ads Button Text",
+        "adsLink": "Ads Link",
+        "testimonialsTitle": "Testimonials Title",
+        "testimonialsSubtitle": "Testimonials Subtitle",
+        "testimonialsDescription": "Testimonials Description",
+        "contactImage": "Contact Image",
+        "contactTitle": "Contact Title",
+        "contactDescription": "Contact Description",
+        "headTag": "Head Tag Content"
+      },
+      "descriptions": {
+        "logo": "Upload a logo for your website.",
+        "favicon": "Upload a favicon for your website.",
+        "isMaintenanceMode": "Temporarily disable public access to the website.",
+        "showNewArrivals": "Show new arrivals on the home page.",
+        "showTrending": "This section contains new products from the homepage.",
+        "showAds": "This section contains advertisements from the homepage.",
+        "showTestimonials": "This section contains customer reviews from the homepage."
+      },
+      "placeholders": {
+        "headTag": "Add custom meta tags or scripts for this page."
+      },
+      "validations": {
+        "siteName": {
+          "required": "Site name is required."
+        },
+        "siteDescription": {
+          "required": "Site description is required."
+        },
+        "siteLogo": {
+          "required": "Site logo is required."
+        },
+        "siteFavicon": {
+          "required": "Site favicon is required."
+        },
+        "deliveryFee": {
+          "required": "Delivery fee is required."
+        },
+        "freeDeliveryLimit": {
+          "required": "Free delivery limit is required."
+        },
+        "taxPercentage": {
+          "required": "Tax percentage is required."
+        },
+        "currencyCode": {
+          "required": "Currency code is required."
+        }
+      }
+    }
+  },
+  "loading": {
+    "brand": "MAWTIN",
+    "tagline": "SPACES THAT INSPIRE",
+    "status": "Loading Experience",
+    "identity": "Architecture & Design",
+    "est": "Est. 2026"
+  },
+  "demo": {
+    "loginButton": "Explore Admin Demo",
+    "loginHint": "Read-only preview for recruiters & evaluators",
+    "banner": "Demo Preview Mode: You can explore the dashboard freely, while saving, deleting, and sensitive data are restricted.",
+    "readOnlyMessage": "Demo Mode (Read-Only): Saving, editing, and deleting are restricted to administrators."
+  }
+}

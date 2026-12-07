@@ -1,0 +1,336 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ==========================
+// User & Auth Models
+// ==========================
+
+enum UserRole {
+  USER
+  ADMIN
+}
+
+enum UserStatus {
+  ACTIVE
+  BANNED
+}
+
+model User {
+  id            String     @id @default(cuid())
+  name          String?
+  email         String?    @unique
+  password      String?
+  image         String?
+  phone         String?
+  role          UserRole   @default(USER)
+  status        UserStatus @default(ACTIVE)
+  emailVerified DateTime?  @map("email_verified")
+  accounts      Account[]
+  Addresses     Address[]
+  sessions      Session[]
+
+  lastLoginAt DateTime?
+  deletedAt   DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String  @map("user_id")
+  type              String
+  provider          String
+  providerAccountId String  @map("provider_account_id")
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique @map("session_token")
+  userId       String   @map("user_id")
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  id      String   @id @default(cuid())
+  email   String
+  token   String   @unique
+  expires DateTime
+
+  @@unique([email, token])
+}
+
+model ResetPasswordToken {
+  id      String   @id @default(cuid())
+  email   String
+  token   String   @unique
+  expires DateTime
+
+  @@unique([email, token])
+}
+
+model Address {
+  id         String  @id @default(uuid())
+  country    String?
+  city       String?
+  street     String?
+  postalCode String?
+  isDefault  Boolean @default(false)
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// ==========================
+// Project Models
+// ==========================
+
+enum ProjectType {
+  SALE
+  RENT
+}
+
+model Project {
+  id      String   @id @default(cuid())
+  slug    String   @unique
+  name    String
+  image   String
+  gallery String[]
+
+  price       Float
+  listingType ProjectType @default(SALE)
+
+  area      Float?
+  bedrooms  Int?
+  bathrooms Int?
+  parking   Int?
+
+  location String
+  mapUrl   String?
+
+  features String[]
+
+  isFeatured  Boolean @default(false)
+  isPublished Boolean @default(false)
+
+  translations ProjectTranslation[]
+  categories   ProjectCategoryLink[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ProjectTranslation {
+  id        String @id @default(cuid())
+  projectId String
+  language  String @db.VarChar(8)
+
+  title           String
+  description     String
+  longDescription String? @db.Text
+
+  project Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+
+  @@unique([projectId, language])
+  @@index([projectId])
+  @@index([language])
+}
+
+model ProjectCategoryLink {
+  id         String @id @default(cuid())
+  projectId  String
+  categoryId String
+
+  project  Project         @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  category ProjectCategory @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@unique([projectId, categoryId])
+  @@index([categoryId])
+}
+
+model ProjectCategory {
+  id   String @id @default(cuid())
+  slug String @unique
+  name String
+
+  projects     ProjectCategoryLink[]
+  translations ProjectCategoryTranslation[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ProjectCategoryTranslation {
+  id         String @id @default(cuid())
+  categoryId String
+  language   String @db.VarChar(8)
+  title      String
+
+  category ProjectCategory @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@unique([categoryId, language])
+  @@index([categoryId])
+  @@index([language])
+}
+
+// ==========================
+// Contact (public inquiries)
+// ==========================
+enum MessageStatus {
+  NEW
+  READ
+  REPLIED
+}
+
+model Contact {
+  id        String        @id @default(uuid())
+  name      String
+  email     String
+  message   String        @db.Text
+  status    MessageStatus @default(NEW)
+  isRead    Boolean       @default(false)
+  createdAt DateTime      @default(now())
+
+  @@index([createdAt])
+}
+
+// ==========================
+// Settings Model
+// ==========================
+model SiteSettings {
+  id Int @id @default(1)
+
+  // --- Identity and communication settings ---
+  logoUrl      String?
+  faviconUrl   String?
+  contactEmail String  @default("abdallah.atef0@gmail.com")
+  contactPhone String  @default("+201118125994")
+
+  // --- Status settings ---
+  isMaintenanceMode Boolean @default(false)
+  currencyCode      String  @default("EGP")
+  head              String?
+
+  translations SiteSettingsTranslation[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model SiteSettingsTranslation {
+  id              Int     @id @default(autoincrement())
+  language        String  @db.VarChar(8)
+  siteName        String?
+  siteDescription String?
+
+  siteSettingsId Int
+  siteSettings   SiteSettings @relation(fields: [siteSettingsId], references: [id], onDelete: Cascade)
+
+  @@unique([siteSettingsId, language])
+}
+
+// ==========================
+//  Home Page Settings Model
+// ==========================
+
+model HomePageSettings {
+  id Int @id @default(1)
+
+  // Hero settings
+  heroImageUrl    String?
+  heroButton1Link String?
+  heroButton2Link String?
+
+  // Features icons settings
+  featuresCard1Icon String? @default("FlaskConicalIcon")
+  featuresCard2Icon String? @default("BadgeCheckIcon")
+  featuresCard3Icon String? @default("HistoryIcon")
+
+  // Ads settings
+  adsImageUrl String?
+  adsLink     String?
+
+  // contact settings
+  contactImageUrl String?
+
+  // Controls
+  showTrending     Boolean @default(true)
+  showAds          Boolean @default(true)
+  showTestimonials Boolean @default(true)
+
+  translations HomePageTranslation[]
+
+  updatedAt DateTime @updatedAt
+}
+
+model HomePageTranslation {
+  id       Int    @id @default(autoincrement())
+  language String @db.VarChar(8)
+
+  // Hero texts
+  heroTitle       String?
+  heroHighlight   String?
+  heroDescription String?
+  heroButton1Text String?
+  heroButton2Text String?
+
+  // Features texts
+  featuresTitle            String?
+  featuresHighlight        String?
+  featuresSubtitle         String?
+  featuresDescription      String?
+  featuresCard1Title       String?
+  featuresCard1Description String?
+  featuresCard2Title       String?
+  featuresCard2Description String?
+  featuresCard3Title       String?
+  featuresCard3Description String?
+
+  // Ads texts
+  adsTitle       String?
+  adsHighlight   String?
+  adsDescription String?
+  adsButtonText  String?
+
+  // Testimonials texts
+  testimonialsTitle       String?
+  testimonialsHighlight   String?
+  testimonialsSubtitle    String?
+  testimonialsDescription String?
+
+  // Contact section texts
+  contactTitle       String?
+  contactHighlight   String?
+  contactDescription String?
+
+  homePageSettingsId Int
+  homePageSettings   HomePageSettings @relation(fields: [homePageSettingsId], references: [id], onDelete: Cascade)
+
+  @@unique([homePageSettingsId, language])
+}
