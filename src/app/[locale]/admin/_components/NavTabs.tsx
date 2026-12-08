@@ -69,7 +69,7 @@ const NavTabs = ({ unreadCounts, email }: Props) => {
       return pathname === prefix || pathname.startsWith(`${prefix}/`);
     });
 
-    return activeItem?.value || "products";
+    return activeItem?.value || "projects";
   };
 
   return (
