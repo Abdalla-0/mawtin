@@ -40,7 +40,7 @@ const UpdateProductPage = async ({
 
   return (
     <div className="space-y-5">
-      <h1 className="text-center">{t("updateProduct")}</h1>
+      <h1 className="text-center">{t("updateProject")}</h1>
       <ProjectForm
         type="update"
         project={project}

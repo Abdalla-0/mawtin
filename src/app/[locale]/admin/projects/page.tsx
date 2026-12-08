@@ -66,7 +66,7 @@ const AdminProductsPage = async ({ searchParams }: Props) => {
     <div className="space-y-5">
       <Button asChild>
         <Link href={Routes.ADMIN_PROJECTS_ADD}>
-          {t("admin.actions.addProduct")} <PlusCircle />
+          {t("admin.actions.addProject")} <PlusCircle />
         </Link>
       </Button>
       <ProjectsTableWrapper

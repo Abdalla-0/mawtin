@@ -24,10 +24,10 @@ const NavTabs = ({ unreadCounts, email }: Props) => {
 
   const adminNavLinks = [
     {
-      value: "products",
+      value: "projects",
       href: Routes.ADMIN_PROJECTS,
       icon: Package,
-      title: t("products"),
+      title: t("projects"),
     },
     {
       value: "categories",

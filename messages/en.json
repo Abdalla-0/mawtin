@@ -31,8 +31,8 @@
   },
   "admin": {
     "titles": {
-      "addProduct": "Add Product",
-      "updateProduct": "Update Product",
+      "addProject": "Add Project",
+      "updateProject": "Update Product",
       "addCategory": "Add Category",
       "updateCategory": "Update Category",
       "addArticle": "Add Article",
@@ -40,7 +40,7 @@
     },
     "actions": {
       "addCategory": "Add Category",
-      "addProduct": "Add Product",
+      "addProject": "Add Project",
       "addArticle": "Add Article",
       "updateArticle": "Update Article"
     },
@@ -67,12 +67,10 @@
       "noIdsProvided": "No ids provided."
     },
     "navTabs": {
-      "products": "Products",
+      "projects": "Projects",
       "orders": "Orders",
       "reviews": "Reviews",
       "categories": "Categories",
-      "articles": "Articles",
-      "articleCategories": "Article Categories",
       "users": "Users",
       "messages": "Messages",
       "settings": "Settings"

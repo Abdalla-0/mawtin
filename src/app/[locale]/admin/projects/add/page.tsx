@@ -8,7 +8,7 @@ const AddProductPage = async () => {
   const t = await getTranslations("admin.titles");
   return (
     <div className="space-y-5">
-      <h1 className="text-center">{t("addProduct")}</h1>
+      <h1 className="text-center">{t("addProject")}</h1>
       <ProjectForm type="add" categories={categories ?? []} />
     </div>
   );

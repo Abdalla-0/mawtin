@@ -23,7 +23,7 @@ import { useTransition } from "react";
 import { useForm } from "react-hook-form";
 import { toast } from "sonner";
 import BtnBack from "./BtnBack";
-import CategoriesCheckboxes from "./CategoriesCheckboxes";
+import CategoriesSelect from "./CategoriesSelect";
 import FeaturesInput from "./FeaturesInput";
 
 type Props = {
@@ -224,7 +224,7 @@ const ProjectForm = ({ type, project, categories }: Props) => {
             placeholder={t("placeholders.addFeature")}
           />
 
-          <CategoriesCheckboxes
+          <CategoriesSelect
             name="categories"
             control={form.control}
             categories={categories}
